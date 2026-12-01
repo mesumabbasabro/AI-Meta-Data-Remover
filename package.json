@@ -1,0 +1,13 @@
+{
+  "name": "ai-metadata-remover-blog",
+  "private": true,
+  "version": "1.0.0",
+  "description": "AI Metadata Remover website + Pages CMS and Eleventy blog",
+  "scripts": {
+    "build": "eleventy",
+    "dev": "eleventy --serve"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2"
+  }
+}
