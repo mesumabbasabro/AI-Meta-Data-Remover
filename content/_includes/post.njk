@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ title | escape }} | AI Metadata Remover</title>
+<meta name="description" content="{{ description | escape }}">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#f8fafc">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/blog.css">
+<meta property="og:type" content="article"><meta property="og:title" content="{{ title | escape }}"><meta property="og:description" content="{{ description | escape }}">
+{% if cover %}<meta property="og:image" content="{{ cover | escape }}">{% endif %}
+</head>
+<body>
+<header class="site-header"><div class="shell header-inner"><a class="wordmark" href="/" aria-label="Home"><span class="brand-symbol" aria-hidden="true">✓</span><span>AI Metadata <b>Remover</b></span></a><nav aria-label="Main navigation"><a href="/">Tool</a><a href="/blog/" aria-current="page">Blog</a><a href="/privacy.html">Privacy</a></nav><a class="header-cta" href="/#tool">Use free tool ↗</a></div></header>
+<main>
+<section class="article-top shell"><a class="back-link" href="/blog/">← All articles</a><div class="article-label">{{ category | default('Image Metadata') | escape }} · {{ date | date('MMMM d, yyyy') }}</div><h1>{{ title | escape }}</h1><p class="article-deck">{{ description | escape }}</p></section>
+{% if cover %}<div class="shell article-cover"><img src="{{ cover | escape }}" alt="" loading="lazy"></div>{% endif %}
+<div class="article-layout shell"><article class="article-body">{{ content | safe }}</article><aside class="article-sidebar"><div class="article-tool"><div class="small-kicker">FREE ONLINE TOOL</div><h2>Check what's inside your image.</h2><p>Inspect and remove supported metadata directly in your browser. No signup required.</p><a href="/#tool">Try AI Metadata Remover ↗</a></div></aside></div>
+<section class="shell article-bottom"><div class="end-cta"><div><div class="small-kicker">CHECK. CLEAN. SHARE.</div><h2>Ready to inspect an image?</h2><p>Try our free image metadata checker and remover.</p></div><a href="/#tool">Use free tool ↗</a></div><h2 class="related-heading">More from the blog</h2><div class="blog-grid">{% for post in collections.posts | reverse %}{% if post.url != page.url and loop.index <= 4 %}<a class="blog-card" href="{{ post.url }}"><div class="blog-card-topic">{{ post.data.category | default('Metadata Guides') | escape }}</div><h3>{{ post.data.title | escape }}</h3><p>{{ post.data.description | escape }}</p><span>Read article ↗</span></a>{% endif %}{% endfor %}</div></section>
+</main>
+<footer class="site-footer"><div class="shell footer-inner"><div><a class="footer-brand" href="/">AI Metadata <b>Remover</b></a><p>Free image metadata inspection and cleaning.</p></div><div class="footer-links"><a href="/blog/">Blog</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/about.html">About</a></div></div><div class="shell footer-bottom"><span>© 2026 AI Metadata Remover</span><span>Check. Clean. Share.</span></div></footer>
+</body></html>
